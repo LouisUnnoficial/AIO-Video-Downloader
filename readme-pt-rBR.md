@@ -2,67 +2,67 @@
 
 <img src="app/src/main/ic_rounded_publisher.png" width="150" height="150" alt="TubeAIO NextGen Logo">
 
-# TubeAIO NextGen
+# TubeAIO Próxima geração
 
-### *The Next Generation of All-in-One Video — Rewritten from the Ground Up*
+### *A Próxima Geração de Vídeo Tudo-em-Um — Repensada Desde o Início*
 
-[![License](https://img.shields.io/badge/License-Open%20Source-green?style=for-the-badge)](https://github.com/shibaFoss/AIO-Video-Downloader)
-[![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-blue?style=for-the-badge)](https://tubeaio.com)
-[![Website](https://img.shields.io/badge/🌐-tubeaio.com-orange?style=for-the-badge)](https://tubeaio.com)
-[![GitHub all releases](https://img.shields.io/github/downloads/shibafoss/AIO-Video-Downloader/total?color=brightgreen&label=Total-Downloads&style=for-the-badge)](https://github.com/shibafoss/AIO-Video-Downloader/releases/)
-[![GitHub Stars](https://img.shields.io/github/stars/shibafoss/AIO-Video-Downloader?color=gold&style=for-the-badge)](https://github.com/shibaFoss/AIO-Video-Downloader/stargazers)
+[![Licença](https://img.shields.io/badge/License-Open%20Source-green?style=for-the-badge)](https://github.com/shibaFoss/AIO-Video-Downloader)
+[![Plataforma](https://img.shields.io/badge/Platform-Android%208.0%2B-blue?style=for-the-badge)](https://tubeaio.com)
+[![Site](https://img.shields.io/badge/🌐-tubeaio.com-orange?style=for-the-badge)](https://tubeaio.com)
+[![GitHub todas as versões](https://img.shields.io/github/downloads/shibafoss/AIO-Video-Downloader/total?color=brightgreen&label=Total-Downloads&style=for-the-badge)](https://github.com/shibafoss/AIO-Video-Downloader/releases/)
+[![Estrelas do GitHub](https://img.shields.io/github/stars/shibafoss/AIO-Video-Downloader?color=gold&style=for-the-badge)](https://github.com/shibaFoss/AIO-Video-Downloader/stargazers)
 [![Instagram](https://img.shields.io/badge/Follow-%40shibafoss-ff69b4?logo=instagram&style=for-the-badge)](https://instagram.com/shibafoss)
 <br/>
 <br/>
-[![Download AIO Video Downloader](https://a.fsdn.com/con/app/sf-download-button)](https://tubeaio.com/)
+[![Baixe o AIO Video Downloader](https://a.fsdn.com/con/app/sf-download-button)](https://tubeaio.com/)
 <br/>
-[🌐 Website](https://tubeaio.com) • [🐛 Report Bug](https://github.com/shibaFoss/AIO-Video-Downloader/issues) • [💬 Discussions](https://github.com/shibaFoss/AIO-Video-Downloader/discussions) • [📖 Documentation](docs)
+[🌐 Site](https://tubeaio.com) • [🐛 Reportar um bug](https://github.com/shibaFoss/AIO-Video-Downloader/issues) • [💬 Discussões](https://github.com/shibaFoss/AIO-Video-Downloader/discussions) • [📖 Documentação](docs)
 
-![Feature Cover](others/graphics/feature_cover.png)
+![Capa da Matéria](others/graphics/feature_cover.png)
 
 </div>
 
-## 📌 About the Project
+## 📌 Sobre o projeto
 
-Welcome to **TubeAIO NextGen** — a ground-up reimagining of the
-beloved [AIO Video Downloader](https://github.com/shibaFoss/AIO-Video-Downloader), one of the most
-popular open-source video downloader on GitHub with thousands of downloads and a thriving
-community.
+Bem-vindo ao **TubeAIO NextGen** — uma reimaginação completa do
+amado [AIO Video Downloader]](https://github.com/shibaFoss/AIO-Video-Downloader), um dos mais
+Popular programa de download de vídeos de código aberto no GitHub, com milhares de downloads e uma comunidade próspera.
+comunidade.
 
-### Why a rewrite?
+### Por que uma reescrita??
 
-The original AIO Video Downloader was an incredible piece of software. Built on the rock-solid *
-*[yt-dlp](https://github.com/yt-dlp/yt-dlp)** engine, it delivered a smooth, privacy-respecting
-experience that people genuinely loved. But as the feature requests grew — a recommendation engine,
-torrent support, a full-featured browser, advanced background playback, a movie section — it became
-clear that bolting these onto the existing architecture would eventually compromise performance,
-stability, and developer happiness.
+O AIO Video Downloader original era um software incrível. Construído sobre uma base sólida como uma rocha... *
+*[yt-dlp](https://github.com/yt-dlp/yt-dlp)** motor, proporcionou um funcionamento suave e respeitoso da privacidade
+uma experiência que as pessoas realmente adoraram. Mas, à medida que os pedidos de recursos aumentaram — um mecanismo de recomendação,
+Suporte a torrents, um navegador completo, reprodução avançada em segundo plano, uma seção de filmes — tornou-se
+É evidente que acoplar esses componentes à arquitetura existente acabaria por comprometer o desempenho.
+estabilidade e felicidade do desenvolvedor.
 
-So we made a bold decision: **start fresh.**
+Então tomamos uma decisão ousada: **começar do zero**.**
 
-TubeAIO NextGen is a complete rebuild. Every module, every decision, every line of code has been
-reconsidered from the ground up — not because the old way was wrong, but because the future we want
-to build demands a stronger foundation. The spirit of AIO remains unchanged: open, private, ad-free,
-and community-driven. But now it's built to scale, evolve, and surprise you.
+TubeAIO NextGen é uma reconstrução completa. Cada módulo, cada decisão, cada linha de código foi...
+Repensado desde a base — não porque o método antigo estivesse errado, mas porque é o futuro que queremos.
+Para construir, é necessário um alicerce mais sólido. O espírito do AIO permanece inalterado: aberto, privado, sem anúncios,
+e orientada pela comunidade. Mas agora foi criada para ser escalável, evoluir e surpreender você.
 
-> 🔗 **Coming from the original AIO?** This project is a fresh branch of the original AIO Video
-> Downloader. For the current stable release, visit
-> the [legacy AIO repo](https://github.com/shibaFoss/AIO-Video-Downloader). TubeAIO NextGen is a
-> sibling project with an expanded vision and a fully redesigned architecture.
+> 🔗 **Vindo do AIO original?** Este projeto é um novo ramo do AIO Video original.
+> Downloader. Para a versão estável atual, visite
+> o [repositório AIO legado]](https://github.com/shibaFoss/AIO-Video-Downloader). TubeAIO NextGen é um
+> Projeto irmão com uma visão ampliada e uma arquitetura totalmente redesenhada.
 
-## 🎯 Our Vision — What We're Building
+## 🎯 Nossa visão — O que estamos construindo
 
-This isn't just an update. It's a statement of intent. Here's what the NextGen platform is set to
-deliver:
+Isto não é apenas uma atualização. É uma declaração de intenções. Eis o que a plataforma NextGen está preparada para fazer.
+entregar:
 
-| Feature                            | Description                                                                                                                          |
+| Recurso | Descrição                                                                                                                          |
 |:-----------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------|
-| 🤖 **Smart Recommendation Engine** | Personalized video recommendations based on your watch history, searches, and interactions. Think of it as your own private curator. |
-| 🎵 **Robust Background Audio**     | Keep the music and podcasts playing while you use other apps or lock your screen. No interruptions — just pure audio.                |
-| 🌐 **Built-in Ad-Free Browser**    | Browse the web completely ad-free with a built-in video grabber that's always watching. Find a video anywhere, grab it instantly.    |
-| 🎬 **Movie Download Section**      | A dedicated section to search movie repositories, stream or download films — all from within the app.                                |
-| ⚡ **Torrent Support**              | Download files and media directly via torrent, without needing a separate app or tool.                                               |
-| 🔒 **Private Vault**               | Secure, app-locked storage for your sensitive media — hidden from the gallery and protected.                                         |
+| 🤖 **Mecanismo de Recomendação Inteligente** | Recomendações de vídeos personalizadas com base no seu histórico de visualização, pesquisas e interações. Pense nisso como seu curador particular.
+| 🎵 **Áudio robusto em segundo plano** | Continue ouvindo música e podcasts enquanto usa outros aplicativos ou bloqueia a tela. Sem interrupções — apenas áudio puro.                |
+| 🌐 **Navegador integrado sem anúncios** | Navegue na web sem anúncios, com um recurso integrado de captura de vídeo que está sempre monitorando. Encontre um vídeo em qualquer lugar e baixe-o instantaneamente.
+| 🎬 **Seção de Download de Filmes** | Uma seção dedicada para pesquisar em repositórios de filmes, assistir online ou baixar filmes — tudo dentro do aplicativo.                                |
+| ⚡ **Suporte a Torrent** | Baixe arquivos e mídias diretamente via torrent, sem precisar de um aplicativo ou ferramenta separada.                                               |
+| 🔒 **Cofre Privado** | Armazenamento seguro e protegido por aplicativo para suas mídias confidenciais — oculto da galeria e protegido.                                         |
 | 🎬 **Powerful Video Player**       | Hardware-accelerated playback, subtitle support, up to 4K quality, and casting support.                                              |
 | 🌍 **Universal Platform Support**  | Works with 1000+ websites via yt-dlp, plus the built-in browser for everything else.                                                 |
 | 🛡️ **100% Ad-Free & Open Source** | No ads, no trackers, no telemetry. Just you, your content, and your privacy.                                                         |
@@ -177,38 +177,38 @@ project that respects user privacy.
 3. Make your changes, write tests if applicable, and submit a pull request.
 4. Join the discussion and help shape the future of the project.
 
-> 💬 **Want to get involved?** Open
-> a [New Issue](https://github.com/shibaFoss/AIO-Video-Downloader/issues) with the tag
-`[NextGen Contributor]` and tell us how you'd like to help. We also have
-> a [Discussions page](https://github.com/shibaFoss/AIO-Video-Downloader/discussions) where we talk
-> about features, architecture, and the roadmap.
+> 💬 **Quer participar?** Aberto
+> uma [Nova Edição]](https://github.com/shibaFoss/AIO-Video-Downloader/problemas) com a tag
+`[[Contribuidor NextGen] e diga-nos como você gostaria de ajudar. Também temos
+> uma [página de discussões]](https://github.com/shibaFoss/AIO-Video-Downloader/discussions) onde conversamos
+> sobre funcionalidades, arquitetura e roteiro..
 
-## 🔧 Technical Specifications
+## 🔧 Especificações técnicas
 
-| Specification          | Details                            |
+| Especificação          | Detalhes                            |
 |:-----------------------|:-----------------------------------|
-| **Minimum Android**    | Android 8.0 (API 26)               |
-| **Language**           | 100% Kotlin                        |
-| **Architecture**       | Modular MVVM + Clean Architecture  |
-| **Extraction Engine**  | yt-dlp / youtubedl-android         |
-| **Alternative Engine** | NewPipe Extractor                  |
-| **License**            | Custom Open Source License         |
-| **Website**            | [tubeaio.com](https://tubeaio.com) |
+| **Android mínimo**    | Android 8.0 (API 26)               |
+| **Linguagem**           | 100% Kotlin                        |
+| **Arquitetura** | MVVM Modular + Arquitetura Limpa  |
+| **Motor de Extração**  | yt-dlp / youtubedl-android         |
+| **Motor Alternativo** | Extrator NewPipe                  |
+| **Licença**            | Licença de código aberto personalizada         |
+| **Site**            | [tubeaio.com](https://tubeaio.com) |
 
-## 📜 Multi-Language Support
+## 📜 Suporte a vários idiomas
 
-We're committed to making TubeAIO NextGen accessible to everyone. The README is available in
-multiple languages:
+Estamos empenhados em tornar o TubeAIO NextGen acessível a todos. O arquivo README está disponível em
+vários idiomas:
 
-English | [简体中文](docs/README_ZH.md) | [हिन्दी](docs/README_HI.md) | [Español](docs/README_ES.md) | [Français](docs/README_FR.md) | [Bahasa Indonesia](docs/README_ID.md) | [Русский](docs/README_RU.md) | [Tiếng Việt](docs/README_VI.md)
+Inglês | Chinês simplificado](docs/README_ZH.md) | [हिन्दी](docs/README_HI.md) | [Espanhol (docs/README_ES.md) | [Français](docs/README_FR.md) | [Indonésio](docs/README_ID.md) | [Russo](docs/README_RU.md) | [Vietnamita](docs/README_VI.md)
 
-### 🌟 If You Like What We're Building — Give Us a Star!
+### 🌟 Se você gosta do que estamos construindo, dê-nos uma estrela!
 
-It takes a second, and it really helps more people discover the project. Every ⭐ means the world to
-us.
+Leva apenas um segundo e ajuda muito mais pessoas a descobrirem o projeto. Cada ⭐ significa tudo para
+nós.
 
-[![Star on GitHub](https://img.shields.io/github/stars/shibafoss/AIO-Video-Downloader?style=for-the-badge&logo=github)](https://github.com/shibaFoss/AIO-Video-Downloader/stargazers)
+[![Dê uma estrela no GitHub](https://img.shields.io/github/stars/shibafoss/AIO-Video-Downloader?style=for-the-badge&logo=github)](https://github.com/shibaFoss/AIO-Video-Downloader/stargazers)
 
-**Made with ❤️ in India 🇮🇳**
+**Feito com ❤️ na Índia 🇮🇳**
 
-*Respecting Privacy • Promoting Transparency • Building the Future*
+*Respeitar a privacidade • Promover a transparência • Construir o futuro*
